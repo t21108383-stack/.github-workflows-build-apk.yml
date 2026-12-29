@@ -16,7 +16,7 @@ jobs:
         with:
           gradle-version: '8.9'
       - run: |
-          rm -rf _proj && mkdir -p _proj && unzip -o HenZakerAndroid_v12.zip  -d _proj
+          rm -rf _proj && mkdir -p _proj && unzip -o HenZakerAndroid_v13.zip  -d _proj
           PROJ_DIR=$(find _proj -name "settings.gradle*" -exec dirname {} \; | head -n 1)
           cd "$PROJ_DIR"
           gradle assembleDebug --stacktrace
